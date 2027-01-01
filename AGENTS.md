@@ -65,6 +65,7 @@ There is no CardView3; numbering skips from 2 to 4.
   classes because they are a library API surface.
 - **English:** Prefer US English.
 - **Documentation:** Write concise documentation for the logic and end sentences with a period.
+- **Commit messages:** Never put a full stop at the end of a commit message.
 
 ## Build and run
 
